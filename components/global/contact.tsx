@@ -132,6 +132,12 @@ export default function ContactSection(): React.JSX.Element {
                     >
                       info@careercoachpradeep.com
                     </a>
+                      <a
+                      href="mailto:careercoach.pradeep@gmail.com"
+                      className="text-sm font-medium text-white hover:text-blue-300 transition-colors mt-0.5 block"
+                    >
+                      careercoach.pradeep@gmail.com
+                    </a>
                   </div>
                 </div>
 

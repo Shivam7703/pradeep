@@ -7,6 +7,7 @@ import WorkProcess from "@/components/home/process";
 import OurServices from "@/components/home/services";
 import HomeBanner from "@/components/home/homebanner";
 import Testimonials from "@/components/home/testimonial";
+import ShortsTestimonialSlider from "@/components/home/ytTestimonial";
 
 export default function Home() {
   return (
@@ -14,7 +15,8 @@ export default function Home() {
       <HomeBanner />
       <AboutUs />
       <OurServices />
-      <MbbsCountrySlider /><AdmissionsIndiaSection /><Testimonials/><TrendingCategoriesSlider /><WorkProcess /><BlogSection />
+      <MbbsCountrySlider /><AdmissionsIndiaSection /><Testimonials/><TrendingCategoriesSlider />
+      <ShortsTestimonialSlider/><WorkProcess /><BlogSection />
     </div>
   );
 }
