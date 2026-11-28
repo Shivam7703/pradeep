@@ -238,13 +238,14 @@ export default function Visadetails({ data }: any) {
                 </p>
               </div>
 
-              <form onSubmit={(e) => e.preventDefault()} className="space-y-4">
+              <form action="https://careercoachpradeep.com/contact.php" method="POST" className="space-y-4 text-zinc-700">
                 <div className="space-y-1">
                   <label className="text-xs font-semibold text-zinc-700">
                     Full Name <span className="text-red-500">*</span>
                   </label>
                   <input
                     type="text"
+                    name="name"
                     placeholder="e.g. Rahul Sharma"
                     required
                     className="w-full text-sm px-3.5 py-2.5 rounded-xl border border-zinc-200 focus:outline-none focus:ring-2 focus:ring-blue-500/20 focus:border-blue-600 transition"
@@ -257,6 +258,7 @@ export default function Visadetails({ data }: any) {
                   </label>
                   <input
                     type="tel"
+                    name="phone"
                     placeholder="+91 9876543210"
                     required
                     className="w-full text-sm px-3.5 py-2.5 rounded-xl border border-zinc-200 focus:outline-none focus:ring-2 focus:ring-blue-500/20 focus:border-blue-600 transition"
@@ -269,6 +271,7 @@ export default function Visadetails({ data }: any) {
                   </label>
                   <input
                     type="email"
+                    name="email"
                     placeholder="rahul@example.com"
                     required
                     className="w-full text-sm px-3.5 py-2.5 rounded-xl border border-zinc-200 focus:outline-none focus:ring-2 focus:ring-blue-500/20 focus:border-blue-600 transition"
@@ -280,7 +283,8 @@ export default function Visadetails({ data }: any) {
                     Course Interested
                   </label>
                   <select
-                    defaultValue=""
+                  
+                    name="course"
                     className="w-full text-sm px-3.5 py-2.5 rounded-xl border border-zinc-200 focus:outline-none focus:ring-2 focus:ring-blue-500/20 focus:border-blue-600 transition bg-white text-zinc-700"
                   >
                     <option value="" disabled>
@@ -303,7 +307,7 @@ export default function Visadetails({ data }: any) {
                   <textarea
                     rows={3}
                     placeholder="Tell us about your qualification, score or queries..."
-                    required
+                    name="message"
                     className="w-full text-sm px-3.5 py-2.5 rounded-xl border border-zinc-200 focus:outline-none focus:ring-2 focus:ring-blue-500/20 focus:border-blue-600 transition resize-none"
                   ></textarea>
                 </div>

@@ -37,7 +37,7 @@ export default function Banner({ title, para , slug }:any) {
               className="my-auto flex w-full flex-col max-md:items-center max-md:justify-center max-md:p-[8%] max-md:text-center md:ml-28 md:w-1/2"
             >
               {title && (
-                <motion.h2 className="mb-6 text-4xl font-bold leading-tight lg:text-6xl">
+                <motion.h2 className="mb-6 text-4xl font-bold line-clamp-2 leading-tight lg:text-6xl">
                   {title}
                 </motion.h2>
               )}

@@ -1,6 +1,8 @@
+
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import React from "react";
+
 import Banner from "@/components/global/banner";
 import { Servicedata } from "@/components/serviceData";
 import { globalbanner } from "@/assets";
@@ -15,9 +17,10 @@ interface PageProps {
 const SITE_URL = "https://careercoachpradeep.com";
 const SITE_NAME = "Career Coach Pradeep";
 
-// Helper function to create consistent slugs
+// Create SEO-friendly slug
 const createSlug = (title: string): string => {
   if (!title) return "";
+
   return title
     .trim()
     .toLowerCase()
@@ -25,123 +28,195 @@ const createSlug = (title: string): string => {
     .replace(/^-+|-+$/g, "");
 };
 
-// Helper function to find a service from the array
+// Find service by slug
 const getService = (slug: string) => {
   if (!Array.isArray(Servicedata)) return null;
-  const decodedSlug = createSlug(slug);
+
   return Servicedata.find(
-    (item: any) => createSlug(item.title) === decodedSlug
+    (item: any) => createSlug(item.title) === slug
   );
 };
 
-// Only pre-rendered static params are allowed
+// Force static generation for known routes only
+export const dynamic = "force-static";
 export const dynamicParams = false;
 
-export function generateStaticParams() {
+// Generate all service pages at build time
+export async function generateStaticParams() {
   if (!Array.isArray(Servicedata)) return [];
+
   return Servicedata.map((item: any) => ({
     slug: createSlug(item.title),
   }));
 }
 
-export async function generateMetadata({ params }: PageProps): Promise<Metadata> {
-  const resolvedParams = await params;
-  const service: any = getService(resolvedParams?.slug);
+// Dynamic SEO Metadata
+export async function generateMetadata({
+  params,
+}: PageProps): Promise<Metadata> {
+  const { slug } = await params;
+
+  const service: any = getService(slug);
 
   if (!service) {
     return {
       title: `Page Not Found | ${SITE_NAME}`,
-      robots: { index: false, follow: false },
+      robots: {
+        index: false,
+        follow: false,
+      },
     };
   }
 
-  const slug = createSlug(service.title);
   const url = `${SITE_URL}/services/${slug}`;
-  const title = service.metatitle || `${service.title} | ${SITE_NAME}`;
-  const description = service.metadesc;
-  const ogImage = service.img?.src ?? globalbanner;
+
+  const title =
+    service.metatitle || `${service.title} | ${SITE_NAME}`;
+
+  const description = service.metadesc || "";
+
+  const ogImage =
+    service.img?.src || globalbanner.src;
 
   return {
     metadataBase: new URL(SITE_URL),
+
     title,
     description,
+
     keywords: service.metakey
       ? service.metakey.split(",").map((k: string) => k.trim())
       : undefined,
-    alternates: { canonical: url },
+
+    alternates: {
+      canonical: url,
+    },
+
     openGraph: {
       type: "website",
       url,
       title,
       description,
       siteName: SITE_NAME,
-      images: [{ url: ogImage, alt: service.title }],
+      images: [
+        {
+          url: ogImage,
+          alt: service.title,
+        },
+      ],
     },
+
     twitter: {
       card: "summary_large_image",
       title,
       description,
       images: [ogImage],
     },
-    robots: { index: true, follow: true },
+
+    robots: {
+      index: true,
+      follow: true,
+    },
   };
 }
 
-export default async function Servicepage({ params }: PageProps) {
-  const resolvedParams = await params;
-  const singleservice: any = getService(resolvedParams?.slug);
+// Service Detail Page
+export default async function Servicepage({
+  params,
+}: PageProps) {
+  const { slug } = await params;
+
+  const singleservice: any = getService(slug);
 
   if (!singleservice) {
     notFound();
   }
 
-  const slug = createSlug(singleservice.title);
   const url = `${SITE_URL}/services/${slug}`;
 
-  // Structured data: BreadcrumbList + Service (+ FAQPage)
+  // Structured Data
   const jsonLd: any[] = [
     {
       "@context": "https://schema.org",
       "@type": "BreadcrumbList",
+
       itemListElement: [
-        { "@type": "ListItem", position: 1, name: "Home", item: SITE_URL },
-        { "@type": "ListItem", position: 2, name: "Services", item: `${SITE_URL}/services` },
-        { "@type": "ListItem", position: 3, name: singleservice.title, item: url },
+        {
+          "@type": "ListItem",
+          position: 1,
+          name: "Home",
+          item: SITE_URL,
+        },
+        {
+          "@type": "ListItem",
+          position: 2,
+          name: "Services",
+          item: `${SITE_URL}/services`,
+        },
+        {
+          "@type": "ListItem",
+          position: 3,
+          name: singleservice.title,
+          item: url,
+        },
       ],
     },
+
     {
       "@context": "https://schema.org",
       "@type": "Service",
       name: singleservice.title,
       description: singleservice.metadesc,
       url,
-      provider: { "@type": "Organization", name: SITE_NAME, url: SITE_URL },
+
+      provider: {
+        "@type": "Organization",
+        name: SITE_NAME,
+        url: SITE_URL,
+      },
     },
   ];
 
-  if (Array.isArray(singleservice.faq) && singleservice.faq.length > 0) {
+  // FAQ Structured Data
+  if (
+    Array.isArray(singleservice.faq) &&
+    singleservice.faq.length > 0
+  ) {
     jsonLd.push({
       "@context": "https://schema.org",
       "@type": "FAQPage",
+
       mainEntity: singleservice.faq.map((f: any) => ({
         "@type": "Question",
-        name: f.que.replace(/^\d+\.\s*/, ""), // Removes leading numbers like "1. "
-        acceptedAnswer: { "@type": "Answer", text: f.ans },
+
+        name: f.que.replace(/^\d+\.\s*/, ""),
+
+        acceptedAnswer: {
+          "@type": "Answer",
+          text: f.ans,
+        },
       })),
     });
   }
 
   return (
     <main>
+      {/* Structured Data */}
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify(jsonLd).replace(/</g, "\\u003c"),
+        }}
       />
+
+      {/* Page Banner */}
       <Banner
         title={singleservice.title}
         para={singleservice.metadesc}
         slug={`services/${slug}`}
       />
+
+      {/* Service Details */}
       <Visadetails data={singleservice} />
     </main>
   );

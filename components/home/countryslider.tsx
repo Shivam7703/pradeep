@@ -1,5 +1,5 @@
 "use client"
-import { ind,georg,kyr,kazak,russ,uzb,maur } from '@/assets';
+import { ind,georg,kyr,kazak,russ,uzb,maur, dubai, uk, australia, ireland, newzland } from '@/assets';
 import Image from 'next/image';
 import React, { useState, useEffect } from 'react';
 import { LuArrowRight, LuCheck, LuChevronLeft, LuChevronRight, LuClock, LuGraduationCap, LuIndianRupee, } from 'react-icons/lu';
@@ -27,6 +27,115 @@ const mbbsCountries = [
       'AIIMS New Delhi',
       'Kasturba Medical College (KMC) Manipal',
       'King George\'s Medical University (KGMU) Lucknow'
+    ]
+  },
+  {
+    id: 'australia',
+    name: 'Australia',
+    tagline: 'Globally prestigious medical degrees with high post-study ROI',
+    budget: '₹1.8 - ₹3.5 Crore',
+    duration: '5 - 6 Years + 1 Year Internship',
+    medium: '100% English',
+    badge: 'Global Recognition',
+    color: 'from-sky-600 to-blue-800',
+    image: australia, // Replace with your image asset reference
+    highlights: [
+      'AMC & WHO Accredited World-Ranked Universities',
+      'FMGE/NExT Exemption for Practice in India (AMC Reg.)',
+      'High Post-Study Work Rights & Residency Pathways',
+      'Advanced Clinical Research & Simulation Labs'
+    ],
+    popularUniversities: [
+      'The University of Melbourne',
+      'The University of Sydney',
+      'Monash University'
+    ]
+  },
+  {
+    id: 'uk',
+    name: 'United Kingdom',
+    tagline: 'Iconic medical institutions with direct NHS clinical training',
+    budget: '₹1.8 - ₹3.8 Crore',
+    duration: '5 - 6 Years',
+    medium: '100% English',
+    badge: 'GMC Accredited',
+    color: 'from-indigo-600 to-blue-900',
+    image: uk, // Replace with your image asset reference
+    highlights: [
+      'Globally Respected GMC & WHO Recognized Degrees',
+      'FMGE/NExT Exemption in India Post-UK Registration',
+      'Paid 2-Year NHS Foundation Programme Pathway',
+      'Cutting-edge Research & Interdisciplinary Learning'
+    ],
+    popularUniversities: [
+      'University of Oxford',
+      'University of Cambridge',
+      'Imperial College London'
+    ]
+  },
+  {
+    id: 'ireland',
+    name: 'Ireland',
+    tagline: 'Top European English-speaking hub with global career mobility',
+    budget: '₹1.5 - ₹2.6 Crore',
+    duration: '5 - 6 Years',
+    medium: '100% English',
+    badge: 'EU Medical Degree',
+    color: 'from-emerald-600 to-green-800',
+    image: ireland, // Replace with your image asset reference
+    highlights: [
+      'IMC & WHO Accredited European Medical Qualification',
+      'Strong Clinical Rotations in Irish Teaching Hospitals',
+      'High USMLE, PLAB & Global Residency Match Rates',
+      'Safe, Multicultural & English-Speaking Environment'
+    ],
+    popularUniversities: [
+      'Trinity College Dublin',
+      'University College Dublin (UCD)',
+      'RCSI University of Medicine and Health Sciences'
+    ]
+  },
+  {
+    id: 'dubai',
+    name: 'Dubai (UAE)',
+    tagline: 'World-class healthcare infrastructure just 3 hours from India',
+    budget: '₹1.0 - ₹2.0 Crore',
+    duration: '6 Years (Inc. Internship)',
+    medium: '100% English',
+    badge: 'Close to Home',
+    color: 'from-amber-500 to-yellow-700',
+    image: dubai, // Replace with your image asset reference
+    highlights: [
+      'NMC & WHO Approved Modern Medical Curriculum',
+      'Close Proximity to India & Familiar Cultural Comfort',
+      'Clinical Training in JCI-Accredited Ultra-Modern Hospitals',
+      'Strong Career Opportunities Across Gulf & Global Markets'
+    ],
+    popularUniversities: [
+      'Mohammed Bin Rashid University (MBRU)',
+      'Gulf Medical University (GMU)',
+      'University of Sharjah'
+    ]
+  },
+  {
+    id: 'newzealand',
+    name: 'New Zealand',
+    tagline: 'High quality of life with globally accredited MBChB training',
+    budget: '₹2.3 - ₹3.3 Crore',
+    duration: '6 Years (Inc. Pre-Med)',
+    medium: '100% English',
+    badge: 'MCNZ Accredited',
+    color: 'from-teal-600 to-cyan-800',
+    image: newzland, // Replace with your image asset reference
+    highlights: [
+      'MCNZ & AMC Accredited Degree Recognized Worldwide',
+      'FMGE/NExT Exemption in India Post-NZ Registration',
+      'High Doctor Salaries & Up to 3-Year Post-Study Visa',
+      'Safe, Peaceful Environment with Practical Clinical Focus'
+    ],
+    popularUniversities: [
+      'University of Auckland',
+      'University of Otago'
     ]
   },
   {

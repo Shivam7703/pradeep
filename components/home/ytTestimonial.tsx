@@ -27,6 +27,16 @@ const BASE_SHORTS: ShortItem[] = [
     title: "Student Testimonial 2",
     subtitle: "Mentorship Experience",
   },
+  {
+    id: "IlUdQPKfWVs",
+    title: "Student Testimonial 3",
+    subtitle: "Admission Success Story",
+  },
+  {
+    id: "Z3w1sInOXBk",
+    title: "Student Testimonial 4",
+    subtitle: "Student Feedback & Journey",
+  },
 ];
 
 // Repeated array so Swiper's infinite loop has enough slides for 4-column desktop view

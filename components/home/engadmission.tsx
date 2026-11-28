@@ -105,7 +105,7 @@ export default function AdmissionsIndiaSection(): React.JSX.Element {
         {/* Header */}
         <div className="text-center max-w-2xl mx-auto mb-12">
           <span className="inline-flex items-center gap-1.5 py-1 px-3.5 rounded-full text-xs font-semibold bg-blue-100 text-blue-800 mb-3">
-            <LuShieldCheck className="w-4 h-4" /> Admission Guidance 2026–27
+            <LuShieldCheck className="w-4 h-4" /> Admission Guidance 2027–28
           </span>
           <h2 className="text-3xl sm:text-4xl font-semibold text-zinc-900 tracking-tight">
             Engineering & Management <span className="text-orange-600">Admissions Made Easier</span>

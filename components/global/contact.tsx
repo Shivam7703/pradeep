@@ -13,16 +13,7 @@ import {
 } from 'react-icons/lu';
 
 export default function ContactSection(): React.JSX.Element {
-  const [formData, setFormData] = useState({
-    name: '',
-    email: '',
-    phone: '',
-    course: '',
-    message: '',
-  });
 
-  const [isSubmitting, setIsSubmitting] = useState(false);
-  const [isSubmitted, setIsSubmitted] = useState(false);
 
 
   return (
@@ -177,25 +168,7 @@ export default function ContactSection(): React.JSX.Element {
             <p className="text-zinc-600 text-xs sm:text-sm mb-6">
               Fill in details below for quick call-back from our admission counselors.
             </p>
-
-            {isSubmitted ? (
-              <div className="bg-emerald-50 border border-emerald-200 rounded-2xl p-8 text-center space-y-3">
-                <LuCircleCheck className="w-12 h-12 text-emerald-600 mx-auto" />
-                <h4 className="text-xl font-bold text-zinc-900">
-                  Thank You for Reaching Out!
-                </h4>
-                <p className="text-sm text-zinc-600">
-                  Your message has been received. Our counselor will get back to you shortly.
-                </p>
-                <button
-                  onClick={() => setIsSubmitted(false)}
-                  className="mt-4 px-6 py-2.5 rounded-xl bg-emerald-600 text-white font-bold text-xs hover:bg-emerald-700 transition-colors"
-                >
-                  Send Another Message
-                </button>
-              </div>
-            ) : (
-              <form  className="space-y-4">
+              <form  className="space-y-4 text-zinc-700" action="https://careercoachpradeep.com/contact.php" method="POST">
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                   {/* Full Name */}
                   <div>
@@ -205,9 +178,7 @@ export default function ContactSection(): React.JSX.Element {
                     <input
                       type="text"
                       name="name"
-                      required
-                      value={formData.name}
-                      
+                      required                     
                       placeholder="e.g. Rahul Sharma"
                       className="w-full px-4 py-3 rounded-xl border border-zinc-200 placeholder:text-zinc-500 text-sm outline-none transition-all"
                     />
@@ -222,14 +193,14 @@ export default function ContactSection(): React.JSX.Element {
                       type="tel"
                       name="phone"
                       required
-                      value={formData.phone}
-                      
+                     
                       placeholder="+91 9876543210"
                       className="w-full px-4 py-3 rounded-xl border border-zinc-200 placeholder:text-zinc-500 text-sm outline-none transition-all"
                     />
                   </div>
                 </div>
 
+                {/* Email Address */}
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                   {/* Email */}
                   <div>
@@ -239,9 +210,7 @@ export default function ContactSection(): React.JSX.Element {
                     <input
                       type="email"
                       name="email"
-                      required
-                      value={formData.email}
-                      
+                      required                      
                       placeholder="rahul@example.com"
                       className="w-full px-4 py-3 rounded-xl border border-zinc-200 placeholder:text-zinc-500 text-sm outline-none transition-all"
                     />
@@ -254,8 +223,7 @@ export default function ContactSection(): React.JSX.Element {
                     </label>
                     <select
                       name="course"
-                      value={formData.course}
-                      
+                      required
                       className="w-full px-4 py-3 rounded-xl border border-zinc-200  placeholder:text-zinc-500 text-sm outline-none transition-all text-zinc-700"
                     >
                       <option value="">Select Course...</option>
@@ -275,10 +243,7 @@ export default function ContactSection(): React.JSX.Element {
                   <textarea
                     name="message"
                     rows={4}
-                    required
-                    value={formData.message}
-                    
-                    placeholder="Tell us about your qualification, score or queries..."
+                    placeholder="Tell us about your queries..."
                     className="w-full px-4 py-3 rounded-xl border border-zinc-200 placeholder:text-zinc-500 text-sm outline-none transition-all resize-none"
                   />
                 </div>
@@ -286,20 +251,12 @@ export default function ContactSection(): React.JSX.Element {
                 {/* Submit Button */}
                 <button
                   type="submit"
-                  disabled={isSubmitting}
                   className="w-full py-3.5 px-6 rounded-xl bg-orange-600 hover:bg-blue-700 text-white font-bold text-sm flex items-center justify-center gap-2 transition-all "
                 >
-                  {isSubmitting ? (
-                    <span>Submitting Message...</span>
-                  ) : (
-                    <>
                       <span>Submit Inquiry</span>
                       <LuSend className="w-4 h-4" />
-                    </>
-                  )}
                 </button>
               </form>
-            )}
           </motion.div>
         </div>
       </div>

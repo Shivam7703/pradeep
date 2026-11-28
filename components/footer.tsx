@@ -21,27 +21,27 @@ type FooterLink = {
 
 const quickLinks: FooterLink[] = [
   { name: 'Home', href: '/' },
-  { name: 'About Us', href: '/about' },
+  { name: 'About Us', href: '/about-us' },
   { name: 'Blogs', href: '/blogs' },
   { name: 'Services', href: '/services' },
   { name: 'Privacy Policy', href: '/privacy-policy' },
-  { name: 'Contact Us', href: '/contact' },
+  { name: 'Contact Us', href: '/contact-us' },
 ]
 
 const servicesLinks: FooterLink[] = [
-   { name: 'MBBS In India', href: '/services/mbbs-in-india' },
-      { name: 'Btech Admission', href: '/services/b-tech-admission' },
-        { name: 'MBBS In Abroad', href: '/services/mbbs-abroad' },
-         { name: 'BBA', href: '/services/bba' },
-          { name: 'Bcom', href: '/services/b-com' },
-          { name: 'Online MBA in Business Analytics', href: '/services/online-mba-in-business-analytics' },
+  { name: 'MBBS In India', href: '/services/mbbs-in-india' },
+  { name: 'Btech Admission', href: '/services/b-tech-admission' },
+  { name: 'MBBS In Abroad', href: '/services/mbbs-abroad' },
+  { name: 'BBA', href: '/services/bba' },
+  { name: 'Bcom', href: '/services/b-com' },
+  { name: 'Online MBA in Business Analytics', href: '/services/online-mba-in-business-analytics' },
 ]
 
 const socialLinks = [
-  { icon: FiFacebook, href: '#', label: 'Facebook' },
-  { icon: FiInstagram, href: '#', label: 'Instagram' },
-  { icon: FiLinkedin, href: '#', label: 'LinkedIn' },
-  { icon: FiYoutube, href: '#', label: 'YouTube' },
+  { icon: FiFacebook, href: 'https://www.facebook.com/people/Pradeep-Jain/61560891691651/', label: 'Facebook' },
+  { icon: FiInstagram, href: 'https://www.instagram.com/guidancewithpradeep/', label: 'Instagram' },
+  { icon: FiLinkedin, href: 'https://www.linkedin.com/in/pradeep-jain-0045b4124/', label: 'LinkedIn' },
+  { icon: FiYoutube, href: 'https://www.youtube.com/@CareerCoachPradeep', label: 'YouTube' },
 ]
 
 export default function Footer() {
@@ -120,12 +120,12 @@ export default function Footer() {
               <li className="flex items-start gap-3 text-gray-50">
                 <FiMapPin className="mt-0.5 h-5 w-5 shrink-0 text-white" />
                 <span>Vasant Kunj, New Delhi - 110070, <br />  Dehradun
-Uttarakhand, India.</span>
+                  Uttarakhand, India.</span>
               </li>
 
               <li>
                 <a
-                  href="tel:+919876543210"
+                  href="tel:+91-8510930478"
                   className="flex items-center gap-3 text-gray-50 transition-colors hover:text-white"
                 >
                   <FiPhoneCall className="h-5 w-5 shrink-0 text-white" />
@@ -146,7 +146,7 @@ Uttarakhand, India.</span>
 
             <div className="mt-5">
               <Link
-                href="/apply"
+                href="/contact-us"
                 className="inline-flex items-center gap-2 rounded-full bg-white px-5 py-2.5 text-xs font-semibold text-blue-600 hover:text-white shadow-md shadow-blue-500/20 transition-colors hover:bg-zinc-700"
               >
                 <span>Apply For Admission</span>
@@ -165,7 +165,7 @@ Uttarakhand, India.</span>
             <Link href="/privacy-policy" className="hover:text-white transition-colors">
               Privacy Policy
             </Link>
-            <Link href="/terms" className="hover:text-white transition-colors">
+            <Link href="/privacy-policy" className="hover:text-white transition-colors">
               Terms of Service
             </Link>
           </div>

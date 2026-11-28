@@ -1,4 +1,4 @@
-import { analytics,bba,bcom,btech,career,finance,marketing,mbbsabroad,mbbsindia } from "@/assets";
+import { analytics,bba,bcom,btech,career,finance,globlc,marketing,mbbsabroad,mbbsindia } from "@/assets";
 
 export const Servicedata = [ 
   {
@@ -1441,4 +1441,164 @@ export const Servicedata = [
     }
   ]
   },
+  {
+  "img": globlc,
+  "title": "Educational Admission & School Development Assistance",
+  "metatitle": "Educational Admission & School Development Assistance | Pradeep Career Coach",
+  "metakey": "school admission assistance delhi, cbse affiliation guidance, start a new school, school development assistance, educational admission guidance, school establishment compliance",
+  "metadesc": "Get expert educational admission assistance in Delhi and professional guidance for school establishment, infrastructure planning, and CBSE affiliation with Pradeep Career Coach.",
+  "content": [
+    {
+      "subcontent": [
+        {
+          "para": "<strong>Making Educational Opportunities and Institutional Growth Easier to Navigate</strong>"
+        },
+        {
+          "para": "Whether you are a parent looking for the right school for your child or an educational entrepreneur planning to establish a new institution, the right guidance can make the process more organised and manageable."
+        },
+        {
+          "para": "Pradeep Career Coach offers educational admission and school development assistance to help families understand school admission procedures and support institutions through school establishment and CBSE affiliation-related processes."
+        }
+      ]
+    },
+    {
+      "heading": "<h2>1. School Admission Assistance</h2>",
+      "subcontent": [
+        {
+          "subheading": "Your Child's Educational Future Deserves the Right Start!",
+          "para": "Looking for suitable school admission opportunities in Delhi? Choosing the right school is an important decision for every parent. From understanding admission criteria to completing documentation, each step requires careful planning.",
+          "list": "",
+          "table": ""
+        },
+        {
+          "subheading": "",
+          "para": "We assist parents and students in identifying suitable schools, understanding admission requirements and navigating the application process through professional guidance and institutional coordination.",
+          "list": "",
+          "table": ""
+        },
+        {
+          "subheading": "Our School Admission Assistance Includes:",
+          "para": "",
+          "list": [
+            "School Selection Guidance: Assistance in identifying suitable schools based on academic preferences and requirements.",
+            "Admission Process Guidance: Understanding school admission procedures, eligibility criteria and important timelines.",
+            "Documentation Assistance: Guidance on preparing and organising admission-related documents.",
+            "Institutional Coordination: Support in understanding communication and coordination with schools.",
+            "Parent Guidance: Helping parents make informed decisions throughout the admission process."
+          ],
+          "table": ""
+        },
+        {
+          "subheading": "",
+          "para": "<strong>Make Your Child's School Admission Journey More Organised With the Right Guidance.</strong>",
+          "list": "",
+          "table": ""
+        }
+      ]
+    },
+    {
+      "heading": "<h2>2. School Establishment & CBSE Affiliation Assistance</h2>",
+      "subcontent": [
+        {
+          "subheading": "Planning to Start Your Own School? Let's Build the Foundation Right!",
+          "para": "Establishing a school requires detailed planning, regulatory understanding and compliance with applicable educational standards. Whether you are an educational entrepreneur, trust or organisation planning to start a new institution, understanding the requirements is an important first step.",
+          "list": "",
+          "table": ""
+        },
+        {
+          "subheading": "",
+          "para": "Pradeep Career Coach provides professional assistance to help you navigate school establishment planning, documentation, infrastructure-related requirements and the CBSE affiliation process.",
+          "list": "",
+          "table": ""
+        },
+        {
+          "subheading": "Our School Development Assistance Includes:",
+          "para": "",
+          "list": [
+            "CBSE Affiliation Guidance: Assistance in understanding the CBSE affiliation process, applicable norms and procedures.",
+            "Documentation & Compliance: Guidance on the documentation and regulatory requirements involved in school establishment and affiliation.",
+            "Infrastructure Guidance: Understanding the infrastructure, facilities and other requirements applicable to educational institutions.",
+            "Institutional Planning: Assistance with preliminary planning and understanding key requirements for establishing a school.",
+            "Process Coordination: Support in navigating the different stages of school development and affiliation-related procedures."
+          ],
+          "table": ""
+        },
+        {
+          "subheading": "",
+          "para": "<strong>Have a School Development Plan? Get the Right Professional Guidance to Move Forward.</strong>",
+          "list": "",
+          "table": ""
+        }
+      ]
+    },
+    {
+      "heading": "<h2>Service Overview</h2>",
+      "subcontent": [
+        {
+          "subheading": "",
+          "para": "",
+          "list": "",
+          "table": {
+            "note": "Admission timelines, eligibility rules, and affiliation norms vary according to institutional and regulatory guidelines.",
+            "theading": ["Service Area", "Key Support Provided"],
+            "rows": [
+              { "colum": ["School Admission Assistance", "School selection, eligibility check, timelines, and documentation support in Delhi"] },
+              { "colum": ["CBSE Affiliation Guidance", "Understanding CBSE norms, procedures, and compliance stages"] },
+              { "colum": ["Documentation & Compliance", "Organising regulatory paperwork for establishment and affiliation"] },
+              { "colum": ["Infrastructure & Planning", "Guidance on facility norms and preliminary institutional setup"] },
+              { "colum": ["Target Audience", "Parents, Students, Educational Entrepreneurs, Trusts & Organisations"] }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "heading": "<h2>Why Choose Pradeep Career Coach?</h2>",
+      "subcontent": [
+        {
+          "subheading": "",
+          "para": "",
+          "list": [
+            "Guidance for both parents and educational entrepreneurs.",
+            "Assistance with admission-related procedures.",
+            "Support in understanding CBSE affiliation requirements.",
+            "Documentation and compliance guidance.",
+            "Organised assistance throughout the process."
+          ],
+          "table": ""
+        },
+        {
+          "subheading": "Let's Take the Next Step Together!",
+          "para": "Whether you are planning your child's school admission or looking to establish an educational institution, connect with Pradeep Career Coach for professional guidance and assistance.",
+          "list": "",
+          "table": ""
+        },
+        {
+          "subheading": "",
+          "para": "<strong>Get in Touch Today to Discuss Your Requirements.</strong>",
+          "list": "",
+          "table": ""
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "que": "1. How does Pradeep Career Coach assist parents with school admissions?",
+      "ans": "We help parents identify suitable schools in Delhi based on academic preferences, understand admission criteria and timelines, organise required documents, and navigate institutional communication."
+    },
+    {
+      "que": "2. Who can apply for School Establishment & CBSE Affiliation Assistance?",
+      "ans": "Educational entrepreneurs, trusts, societies, and organisations planning to establish a new school or seeking guidance on CBSE affiliation norms and compliance can use our services."
+    },
+    {
+      "que": "3. What areas are covered under School Development Assistance?",
+      "ans": "Our support covers preliminary institutional planning, understanding infrastructure and facility norms, regulatory documentation, compliance checks, and step-by-step CBSE affiliation process coordination."
+    },
+    {
+      "que": "4. How can I get started with admission or school establishment guidance?",
+      "ans": "You can connect with Pradeep Career Coach to discuss your specific admission requirements or school development plan and receive structured step-by-step guidance."
+    }
+  ]
+}
  ]

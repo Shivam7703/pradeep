@@ -25,6 +25,11 @@ import kazak from "@/assets/home/kazakh.jpg";
 import russ from "@/assets/home/rus.jpg";
 import uzb from "@/assets/home/uzb.jpg";
 import maur from "@/assets/home/maur.jpg";
+import dubai from "@/assets/home/dubai.webp";
+import newzland from "@/assets/home/newzland.webp";
+import ireland from "@/assets/home/ireland.jpg";
+import australia from "@/assets/home/austr.jpg";
+import uk from "@/assets/home/uk.webp";
 
 import learn from "@/assets/home/learn.jpg";
 import skildev from "@/assets/home/skill dev.jpg";
@@ -37,4 +42,4 @@ import cl2 from "@/assets/home/cl2.jpg";
 import cl3 from "@/assets/home/cl3.jpg";
 
 
-export{logo,banner1,banner2,globalbanner,about,about2,about3,about1,analytics,bba,bcom,btech,career,finance,marketing,mbbsabroad,mbbsindia, ind,georg,kyr,kazak,russ,uzb,maur, learn,skildev,webinar,mentor,globlc,cl1,cl2,cl3};
+export{logo,banner1,banner2,globalbanner,about,about2,about3,about1,analytics,bba,bcom,btech,career,finance,marketing,mbbsabroad,mbbsindia, ind,georg,kyr,kazak,russ,uzb,maur, dubai,uk,australia,ireland,newzland, learn,skildev,webinar,mentor,globlc,cl1,cl2,cl3};

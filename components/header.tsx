@@ -23,7 +23,7 @@ const navLinks: NavItem[] = [
     
       { name: 'MBBS In India', href: '/services/mbbs-in-india' },
       { name: 'Btech Admission', href: '/services/b-tech-admission' },
-        { name: 'MBBS In Abroad', href: '/services/mbbs-abroad' },
+      { name: 'MBBS In Abroad', href: '/services/mbbs-abroad' },
       {
         name: 'Management Course Admissions',
         href: '/services/management-admissions',
@@ -35,6 +35,7 @@ const navLinks: NavItem[] = [
           { name: 'Online MBA in Finance', href: '/services/online-mba-in-finance' },
         ],
       },
+      { name: 'Educational Admission & School Development Assistance', href: '/services/educational-admission-school-development-assistance' },
       { name: 'Career Counselling', href: '/services/career-counselling' },
     ],
   },

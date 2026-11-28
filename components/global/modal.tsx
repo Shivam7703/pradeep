@@ -11,12 +11,6 @@ interface AdmissionModalProps {
 export default function AdmissionModal({ isOpen, onClose }: AdmissionModalProps): React.JSX.Element | null {
   if (!isOpen) return null;
 
-  const handleFormSubmit = (e: React.FormEvent<HTMLFormElement>): void => {
-    e.preventDefault();
-    alert('Enquiry submitted!');
-    onClose();
-  };
-
   return (
     <div className="fixed inset-0 z-50 flex items-center justify-center bg-zinc-900/60 backdrop-blur-sm p-4">
       <div className="bg-white rounded-2xl max-w-md w-full p-6 shadow-2xl relative">
@@ -33,11 +27,12 @@ export default function AdmissionModal({ isOpen, onClose }: AdmissionModalProps)
           Get detailed college cut-offs, fee structures, and seat matrix information.
         </p>
 
-        <form onSubmit={handleFormSubmit} className="space-y-3 text-zinc-700">
+        <form action="https://careercoachpradeep.com/contact.php" method="POST" className="space-y-3 text-zinc-700">
           <div>
             <label className="block text-xs font-medium text-zinc-700 mb-1">Student Name</label>
             <input
               required
+              name="name"
               type="text"
               placeholder="Enter full name"
               className="w-full px-3 py-2 border placeholder:text-zinc-400 border-zinc-300 rounded-lg text-sm focus:ring-2 focus:ring-blue-500 focus:outline-none"
@@ -48,22 +43,22 @@ export default function AdmissionModal({ isOpen, onClose }: AdmissionModalProps)
             <input
               required
               type="tel"
+              name="phone"
               placeholder="+91-8510930478"
               className="w-full px-3 py-2 border placeholder:text-zinc-400 border-zinc-300 rounded-lg text-sm focus:ring-2 focus:ring-blue-500 focus:outline-none"
             />
           </div>
           <div>
             <label className="block text-xs font-medium text-zinc-700 mb-1">Course Interested In</label>
-            <select className="w-full px-3 py-2 border placeholder:text-zinc-400 border-zinc-300 rounded-lg text-sm focus:ring-2 focus:ring-blue-500 focus:outline-none">
+            <select name="course" className="w-full px-3 py-2 border placeholder:text-zinc-400 border-zinc-300 rounded-lg text-sm focus:ring-2 focus:ring-blue-500 focus:outline-none">
               <option value="" disabled selected>
                 Select a course
               </option>
-              <option>B.Tech / Engineering</option>
-              <option>MBA / PGDM</option>
-              <option>BBA / IPMAT</option>
-              <option>M.Tech</option>
-              <option>Other</option>
-
+              <option value="Engineering">B.Tech / Engineering</option>
+              <option value="Management">MBA / PGDM</option>
+              <option value="Business">BBA / IPMAT</option>
+              <option value="Research">M.Tech</option>
+              <option value="Other">Other</option>
             </select>
           </div>
           <button
